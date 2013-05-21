@@ -12,12 +12,11 @@
 - python3.2-dev
 - python3.2-dbg
 
-# Adjustments
+## Needed install
+- OpenCV: http://www.raben.com/book/export/html/3
+- libjoystick: http://libjoystick.sourceforge.net/
+
+# Adjustments in QT Creator
 
 - SVN_LOCATION/workgroups/workgrpQt/frontend/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target in QTCreator
 - Add step in Run Settings / Deployment: Make, Make install
-- Install OpenCV: http://www.raben.com/book/export/html/3
-
-## Gamepad
-
-- Install libjoystick: http://libjoystick.sourceforge.net/
