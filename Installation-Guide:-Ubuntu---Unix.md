@@ -1,0 +1,23 @@
+# Requirements
+
+- Ubuntu 12.10
+
+## Needed packages
+
+- libqt4-core/dev/gui
+- qt4-dev-tools 
+- build-essentials
+- subversion
+- qtcreator
+- python3.2-dev
+- python3.2-dbg
+
+# Adjustments
+
+- SVN_LOCATION/workgroups/workgrpQt/frontend/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target in QTCreator
+- Add step in Run Settings / Deployment: Make, Make install
+- Install OpenCV: http://www.raben.com/book/export/html/3
+
+## Gamepad
+
+- Install libjoystick: http://libjoystick.sourceforge.net/
