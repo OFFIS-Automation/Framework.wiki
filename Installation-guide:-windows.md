@@ -1,1 +1,1 @@
-Please use the installer: http://automation.offis.de/downloads/nightly_builds/OFFIS-Automation-Toolbox-Setup.exe
+Please use the installer: http://automation.offis.de/?page_id=82
