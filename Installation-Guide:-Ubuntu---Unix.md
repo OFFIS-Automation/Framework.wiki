@@ -1,6 +1,6 @@
 # Requirements
 
-- Ubuntu 12.10
+- Ubuntu 12.10 or greater
 
 ## Needed packages
 
