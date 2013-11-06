@@ -6,11 +6,11 @@
 
 - libqt4-core/dev/gui
 - qt4-dev-tools 
-- build-essentials
-- subversion
+- build-essential
+- git
 - qtcreator
-- python3.2-dev
-- python3.2-dbg
+- python3.3-dev
+- python3.3-dbg
 
 ## Needed install
 - OpenCV: http://www.raben.com/book/export/html/3
