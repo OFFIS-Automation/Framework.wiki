@@ -15,6 +15,7 @@
 - ROS (hydro): http://wiki.ros.org/hydro/Installation/Ubuntu
  * We recommend the Installation via the Debian package
  * The Debian Package of ROS currently supports Ubuntu up to 13.04  
+ * Nevertheless you can build ROS for newer Versions of Ubuntu (http://wiki.ros.org/hydro/Installation/Source). Attention: This requires a lot of UNIX skills.
 
 # Adjustments in QT Creator
 - GIT_LOCATION/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target in QTCreator (Replace GIT_Location with the path to your OFFIS Automation Framework Repository)
