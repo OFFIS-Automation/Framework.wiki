@@ -14,7 +14,6 @@
 
 ## Needed install
 - OpenCV: http://www.raben.com/book/export/html/3
-- libjoystick: http://libjoystick.sourceforge.net/
 
 # Adjustments in QT Creator
 
