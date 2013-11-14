@@ -11,9 +11,7 @@
 - qtcreator
 - python3.3-dev
 - python3.3-dbg
-
-## Needed install
-- OpenCV: http://www.raben.com/book/export/html/3
+- opencv2.4
 
 # Adjustments in QT Creator
 
