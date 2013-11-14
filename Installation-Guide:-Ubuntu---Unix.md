@@ -13,8 +13,8 @@
 ## Needed packages
 - OpenCV: http://www.raben.com/book/export/html/3 
 - ROS (hydro): http://wiki.ros.org/hydro/Installation/Ubuntu
--- We recommend the Installation via the Debian package
--- The Debian Package of ROS currently supports Ubuntu up to 13.04  
+ * We recommend the Installation via the Debian package
+ * The Debian Package of ROS currently supports Ubuntu up to 13.04  
 
 # Adjustments in QT Creator
 - GIT_LOCATION/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target in QTCreator (Replace GIT_Location with the path to your OFFIS Automation Framework Repository)
