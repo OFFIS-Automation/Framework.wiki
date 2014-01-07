@@ -18,7 +18,8 @@
  * Nevertheless you can build ROS for newer Versions of Ubuntu (http://wiki.ros.org/hydro/Installation/Source). Attention: This requires a lot of UNIX skills.
 
 # Adjustments in QT Creator
-- GIT_LOCATION/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target in QTCreator (Replace GIT_Location with the path to your OFFIS Automation Framework Repository)
+- Add _GIT_LOCATION/bin/debug/plugins_ zu _LD_LIBRARY_PATH_ in _Projects/Target/Desktop/Run_ in QTCreator (Replace _GIT_Location_ with the path to your OFFIS Automation Framework Repository)
+- Add _/opt/ros/hydro/lib_ zu _LD_LIBRARY_PATH_ in _Projects/Target/Desktop/Run_ in QTCreator (Replace 
 - Add step in Run Settings / Deployment: Make, Make install
 
 # ROS-Integration
