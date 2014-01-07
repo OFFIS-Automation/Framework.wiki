@@ -22,4 +22,5 @@
 - Add step in Run Settings / Deployment: Make, Make install
 
 # ROS-Integration
-- To use the ROS image filters the roscore needs to run.
+- To use the ROS image filters the _roscore_ needs to run.
+- You have to run _export ROS_MASTER_URI=http://localhost:11311_ before starting the OFFIS Automation Framework
