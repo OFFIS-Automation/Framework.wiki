@@ -19,7 +19,7 @@
 
 # Adjustments in QT Creator
 - Add GIT_LOCATION/bin/debug/plugins zu LD_LIBRARY_PATH in Projects/Target/Desktop/Run in QTCreator (Replace GIT_Location with the path to your OFFIS Automation Framework Repository)
-- Add /opt/ros/hydro/lib zu LD_LIBRARY_PATH in Projects/Target/Desktop/Run in QTCreator (Replace 
+- Add /opt/ros/hydro/lib zu LD_LIBRARY_PATH in Projects/Target/Desktop/Run in QTCreator (Replace GIT_Location with the path to your OFFIS Automation Framework Repository)
 - Add step in Run Settings / Deployment: Make, Make install (Only if you use ROS)
 
 # ROS-Integration (Only if you use ROS)
