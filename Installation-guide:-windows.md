@@ -1,1 +1,6 @@
-Please use the installer: http://automation.offis.de/?page_id=82
+# Installs
+* Qt >= 5.5
+* Microsoft Visual Studio Express >= 2012 für Windows Desktop
+* Debugging Tools for Windows
+
+# Header / Libraries / Includes
