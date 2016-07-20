@@ -1,4 +1,4 @@
-# To download
+# To download pre-build exe
 * Send an Mail to: tobias.tiemerding@uni-oldenburg.de
 
 # To build OAF yourself
