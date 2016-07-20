@@ -1,10 +1,15 @@
-# Installs
-* Qt >= 5.5.X
-* Microsoft Visual Studio Express 2013 für Windows Desktop
-* Debugging Tools for Windows
+# To download
+* Send an Mail to: tobias.tiemerding@uni-oldenburg.de
 
-# Header / Libraries / Includes
+# To build OAF yourself
+* Qt Open Source Windows x86 >= 5.7
+* Microsoft Visual Studio Express 2015 for Windows Desktop (wdexpress_full.exe)
+* Debugging Tools for Windows (sdksetup.exe)
+
+# Header / Libraries / Includes (copy them to C:/OFFIS Development Environment)
 * Boost Library
 * DirectX SDK (incl. DXShow)
+* GStreamer 
 * OpenCV 3.X
-* Python 3 (incl. Debug, build with MVS2013)
+* Python 3 (incl. Debug, build with MVS2015)
+* winSparkle
